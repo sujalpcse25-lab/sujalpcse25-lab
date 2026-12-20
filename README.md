@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 </p>
 
 - 🎓 BTech CSE, 2nd year student
-- 🌱 Currently learning HTML, Tailwind CSS, JavaScript & DSA
+- 🌱 Currently learning HTML, Tailwind CSS, JavaScript , DSA , Python , OS(Operating System) and OOPS(Object Oreinted Programming JAVA)
 - 🤝 Open to collaboration
 - 🚀 Building projects and learning every day
 
